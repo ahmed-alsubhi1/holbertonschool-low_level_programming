@@ -1,0 +1,3 @@
+# Hello, World
+
+- 0-preprocessor: runs a C file through the preprocessor and saves the result in the file c.
