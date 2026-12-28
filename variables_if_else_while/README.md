@@ -6,3 +6,4 @@
 - 3-print_alphabets.c: C program that prints the alphabet in lowercase and then in uppercase using putchar.
 - 4-print_alphabt.c: C program that prints the lowercase alphabet except q and e using putchar.
 - 4-print_alphabt.c: C program that prints the lowercase alphabet except q and e using putchar.
+- 5-print_numbers.c: C program that prints all single digit numbers of base 10 starting from 0.
