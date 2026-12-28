@@ -4,3 +4,4 @@
 - 1-last_digit.c: C program that prints the last digit of a random number and whether it is greater than 5, 0 or less than 6.
 - 2-print_alphabet.c: C program that prints the alphabet in lowercase using putchar.
 - 3-print_alphabets.c: C program that prints the alphabet in lowercase and then in uppercase using putchar.
+- 4-print_alphabt.c: C program that prints the lowercase alphabet except q and e using putchar.
