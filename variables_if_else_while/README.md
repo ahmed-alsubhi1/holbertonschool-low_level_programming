@@ -11,3 +11,4 @@
 - 7-print_tebahpla.c: C program that prints the lowercase alphabet in reverse using putchar.
 - 7-print_tebahpla.c: C program that prints the lowercase alphabet in reverse using putchar.
 - 8-print_base16.c: C program that prints all the numbers of base 16 in lowercase using putchar.
+- 9-print_comb.c: C program that prints all possible combinations of single-digit numbers separated by a comma and a space.
