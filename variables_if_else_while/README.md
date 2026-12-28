@@ -1,3 +1,4 @@
 # Variables, if, else, while
 
 - 0-positive_or_negative.c: C program that prints whether a random number is positive, zero or negative.
+- 1-last_digit.c: C program that prints the last digit of a random number and whether it is greater than 5, 0 or less than 6.
