@@ -1,2 +1,3 @@
 - sum_to_n.c: fixed loop condition and return value of the counting function.
 - multiplication_table.c: removed the extra col++ inside the nested loop.
+- row_sums.c: fixed the accumulation of current inside total_sum.
