@@ -1,0 +1,1 @@
+- sum_to_n.c: fixed loop condition and return value of the counting function.
